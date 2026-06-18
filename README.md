@@ -1,5 +1,8 @@
 # dep
 
+<img width="561" height="351" alt="image" src="https://github.com/user-attachments/assets/f2f0febd-487e-49a9-a7d7-5e5bc218c93b" />
+
+
 `dep` explains why Python packages are installed in a project that uses
 `pyproject.toml` and `uv.lock`.
 
